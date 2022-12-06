@@ -47,21 +47,20 @@ $schema: Dialog
     - 发言:
         谁: 课小灵
         说:
-          - 复制下面的网站地址栏。
+          - 复制下面的网站到地址栏。
           - |
              
               ```
               https://chat.openai.com
               ```
 
-    - 图片:
-        地址: https://res.pandateacher.com/KSIYWVDP1670324576617.png
-
     - 发言:
         谁: 课小灵
         说:
           - 进入网站后点击**Log in（登录）**按钮。
 
+    - 图片:
+        地址: https://res.pandateacher.com/KSIYWVDP1670324576617.png
 
     - 发言:
         谁: 课小灵
