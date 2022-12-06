@@ -37,12 +37,12 @@ $schema: Dialog
                 - 课小灵建议你更换电脑再使用云桌面哦~
           - 图片:
               地址: https://res.pandateacher.com/M8F7Q5661670322298782.webp
-              对齐: 居中
+              对齐: 居左
               阴影: 隐藏
 
           - CourseFinished: 
           - 结束: 
-              描述: 期待下次再来~
+              描述: 下次用电脑来试试哦~
               返回目录: 否
     
 
@@ -64,8 +64,8 @@ $schema: Dialog
                   云桌面id: dt-DxBhYg9z
               对话占比: 30
 
-    - CourseFinished: 
-    - 结束: 
-        描述: 恭喜你完成挑战~
-        返回目录: 否
+          - CourseFinished: 
+          - 结束: 
+              描述: 恭喜完成挑战~
+              返回目录: 否
 
