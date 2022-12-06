@@ -11,7 +11,7 @@ $schema: Dialog
   内容:
     - 练习场: 
         类型: desktop
-        文稿路径: cloud-desktop
+        文稿路径: 云桌面练习场
         标题: 云桌面
         描述: 点击进入全新的世界
         参数: 
