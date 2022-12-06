@@ -68,13 +68,13 @@ $schema: Dialog
 
           - 练习场:
               类型: desktop
-              文稿路径: cloud-desktop
+              文稿路径: 云桌面练习场
               标题: 云桌面
               描述: 点击进入全新的世界
               首次进入: 是 #控制卡片是否首次打开，不需要可以省略
               参数: 
                 desktop:
-                  云桌面id: dt-DxBhYg9z
+                  云桌面id: dt-ayMT7650 
               对话占比: 30
 
           - CourseFinished: 
