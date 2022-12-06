@@ -86,13 +86,10 @@ $schema: Dialog
 
     - 图片:
         地址: https://res.pandateacher.com/S1BOKJ3H1670324565471.png    
-           
+
     - 发言:
         谁: 课小灵
-        说:
-          - 你看，这是我们的对话，你来试试吧。
-          - 如果有任何问题，可以进群咨询~
+        说:          
 
-    - 图片:
-        地址: https://res.pandateacher.com/MAVZ2YZW1670325859782.png
-      
+          - 你看，这就是我的对话，你来试试吧
+           

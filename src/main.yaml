@@ -77,6 +77,16 @@ $schema: Dialog
                   云桌面id: dt-ayMT7650 
               对话占比: 30
 
+
+          - 发言:
+              谁: 课小灵
+              说:
+                - 如果有任何问题，可以进群咨询~
+
+          - 图片:
+              地址: https://res.pandateacher.com/MAVZ2YZW1670325859782.png
+      
+
           - CourseFinished: 
           - 结束: 
               描述: 恭喜完成体验~
