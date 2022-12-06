@@ -57,26 +57,26 @@ $schema: Dialog
         说:
           - 进入网站后点击**Log in（登录）**按钮。
 
-    - 图片:
-        地址: https://res.pandateacher.com/9X3RQK7A1670324573817.png
 
     - 发言:
         谁: 课小灵
+        自动播放: 是
         说:
-
-          - 输入Email address：**ezcea873@eylink.cn** ，点击**Continue（继续）**按钮。
-
+          - 输入Email address。
+          - |
+             
+              ```
+              ph9098947432@gmail.com
+              ```
+          - 输入Password。 
+         
+          - |
+             
+              ```
+              gbuov90746
+              ```
     - 图片:
-        地址: https://res.pandateacher.com/KARAIVL61670324571052.png
-          
-    - 发言:
-        谁: 课小灵
-        说:
-          
-          - 输入Password：```cdxgi833268```，点击**Continue（继续）**按钮。   
-
-    - 图片:
-        地址: https://res.pandateacher.com/ZGKL78MR1670324557686.png
+        地址: https://res.pandateacher.com/RJWYQCI81670327276753.png   
 
     - 发言:
         谁: 课小灵
