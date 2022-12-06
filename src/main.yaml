@@ -39,7 +39,7 @@ $schema: Dialog
               地址: https://res.pandateacher.com/M8F7Q5661670322298782.webp
               对齐: 居中
               阴影: 隐藏
-              
+
           - CourseFinished: 
           - 结束: 
               描述: 期待下次再来~
@@ -66,6 +66,6 @@ $schema: Dialog
 
     - CourseFinished: 
     - 结束: 
-        描述: 期待下次再来~
+        描述: 恭喜你完成挑战~
         返回目录: 否
 
