@@ -42,6 +42,17 @@ $schema: Dialog
               对齐: 居左
               阴影: 隐藏
 
+          - 发言:
+              谁: 课小灵
+              自动播放: 是                  
+              说:
+                - 如果有任何问题，可以进群咨询~
+
+          - 图片:
+              地址: https://res.pandateacher.com/MAVZ2YZW1670325859782.png
+      
+
+
           - CourseFinished: 
           - 结束: 
               描述: 下次用电脑来试试哦~
@@ -55,14 +66,15 @@ $schema: Dialog
               说:
                 - 云桌面的使用会产生一定的费用，限时免费体验20min。
 
-          - 练习场: 
+          - 练习场:
               类型: desktop
-              文稿路径: 云桌面练习场
+              文稿路径: cloud-desktop
               标题: 云桌面
               描述: 点击进入全新的世界
+              首次进入: 是 #控制卡片是否首次打开，不需要可以省略
               参数: 
                 desktop:
-                  云桌面id: dt-ayMT7650
+                  云桌面id: dt-DxBhYg9z
               对话占比: 30
 
           - CourseFinished: 
