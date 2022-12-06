@@ -91,6 +91,8 @@ $schema: Dialog
         谁: 课小灵
         说:
           - 你看，这是我们的对话，你来试试吧。
+          - 如果有任何问题，可以进群咨询~
 
-
+    - 图片:
+        地址: https://res.pandateacher.com/MAVZ2YZW1670325859782.png
       
