@@ -1,7 +1,7 @@
 {
   "name": "ChatGPT体验",
   "description": "ChatGPT体验",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "main": "main",
   "input": "src",
   "output": "out",
@@ -12,5 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "cover": "https://static.cleword.cn/uploads/9dc019ae/ka811SPhTnKM2iRs8PPk2.webp.png"
+  "cover": "https://static.cleword.cn/uploads/9dc019ae/IczHE_u2MhB_MKbfy1F5g.webp.png"
 }
