@@ -19,7 +19,7 @@ $schema: Dialog
           - 我为你准备了“OpenAI网络加速器”
 
     - 云桌面上传:
-        云桌面id: dt-DxBhYg9z
+        云桌面id: dt-ayMT7650
         文件名: OpenAI网络加速器
         链接: https://res.pandateacher.com/X4LP1E141670317013015.zip
 
@@ -72,8 +72,8 @@ $schema: Dialog
     - 发言:
         谁: 课小灵
         说:
-
-          - 输入Password：**cdxgi833268** ，点击**Continue（继续）**按钮。   
+          
+          - 输入Password：```cdxgi833268```，点击**Continue（继续）**按钮。   
 
     - 图片:
         地址: https://res.pandateacher.com/ZGKL78MR1670324557686.png

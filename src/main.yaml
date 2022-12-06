@@ -60,11 +60,11 @@ $schema: Dialog
               描述: 点击进入全新的世界
               参数: 
                 desktop:
-                  云桌面id: dt-DxBhYg9z
+                  云桌面id: dt-ayMT7650
               对话占比: 30
 
           - CourseFinished: 
           - 结束: 
-              描述: 恭喜完成挑战~
+              描述: 恭喜完成体验~
               返回目录: 否
 
