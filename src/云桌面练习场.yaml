@@ -21,18 +21,72 @@ $schema: Dialog
 
     - 发言:
         谁: 课小灵
+        自动播放: 是
         说:
           - 点击按钮【上传至云桌面】
           - 上传完毕后，就可以在桌面看到对应的文件夹【OpenAI网络加速器】
+
+    - 图片:
+        地址: https://res.pandateacher.com/PV6ZSRDH1670324581246.png
+
+    - 发言:
+        谁: 课小灵
+        自动播放: 是        
+        说:          
           - 打开文件夹，找到**OpenAI网络加速器.exe**并双击。
           - 双击后**不会出现任何反应**，不用担心，他已经在运行了。
-          - 现在关闭这个文件夹，并**打开谷歌浏览器**。
+          - 现在关闭这个文件夹，并打开**谷歌浏览器**。
+
+    - 图片:
+        地址: https://res.pandateacher.com/I5SU164R1670324578927.png
 
     - 发言:
         谁: 课小灵
         说:
-          - 打开 https://chat.openai.com
-          - |
-            账号: ezcea873@eylink.cn <br> 密码: cdxgi833268  
-          - 接下来就可以使用了
+          - 复制这个网站 **https://chat.openai.com** 到地址栏并按回车进入网站。
+
+    - 图片:
+        地址: https://res.pandateacher.com/KSIYWVDP1670324576617.png
+
+    - 发言:
+        谁: 课小灵
+        说:
+          - 进入网站后点击**Log in（登录）**按钮。
+
+    - 图片:
+        地址: https://res.pandateacher.com/9X3RQK7A1670324573817.png
+
+    - 发言:
+        谁: 课小灵
+        说:
+
+          - 输入Email address：**ezcea873@eylink.cn** ，点击**Continue（继续）**按钮。
+
+    - 图片:
+        地址: https://res.pandateacher.com/KARAIVL61670324571052.png
+          
+    - 发言:
+        谁: 课小灵
+        说:
+
+          - 输入Password：**cdxgi833268** ，点击**Continue（继续）**按钮。   
+
+    - 图片:
+        地址: https://res.pandateacher.com/ZGKL78MR1670324557686.png
+
+    - 发言:
+        谁: 课小灵
+        说:          
+
+          - 现在，你已经成功进入ChatGPT页面，接下来就在下方的对话框里输入你想要的内容。
+
+    - 图片:
+        地址: https://res.pandateacher.com/S1BOKJ3H1670324565471.png    
            
+    - 发言:
+        谁: 课小灵
+        说:
+          - 你看，这是我们的对话，你来试试吧。
+
+
+      
