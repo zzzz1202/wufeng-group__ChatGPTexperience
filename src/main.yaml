@@ -39,6 +39,12 @@ $schema: Dialog
               地址: https://res.pandateacher.com/M8F7Q5661670322298782.webp
               对齐: 居中
               阴影: 隐藏
+              
+          - CourseFinished: 
+          - 结束: 
+              描述: 期待下次再来~
+              返回目录: 否
+    
 
       - 模式: 是的，我在电脑上看
         内容:
@@ -59,7 +65,7 @@ $schema: Dialog
               对话占比: 30
 
     - CourseFinished: 
-    - End: 
-
-
+    - 结束: 
+        描述: 期待下次再来~
+        返回目录: 否
 
