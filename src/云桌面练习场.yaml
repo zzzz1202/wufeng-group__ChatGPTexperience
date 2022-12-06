@@ -4,8 +4,8 @@ $schema: Dialog
   标题: 对话标题
 
   人物列表:
-    - 姓名: 大乾  #第二个人物昵称
-      地址: https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
+    - 姓名: 课小灵  #第二个人物昵称
+      地址: https://static.cleword.cn/uploads/488d04a9/U7XG0nrjLwzqTqoFW8oor.webp.png
 
 
   内容:
@@ -14,13 +14,13 @@ $schema: Dialog
         文件名: OpenAI网络加速器
         链接: https://res.pandateacher.com/X4LP1E141670317013015.zip
     - 发言:
-        谁: 大乾
+        谁: 课小灵
         说:
           - 上传完毕后点击桌面的文件夹 “OpenAI网络加速器”
           - 再打开 “OpenAI网络加速器.exe”
     
     - 发言:
-        谁: 大乾
+        谁: 课小灵
         说:
           - 打开 https://chat.openai.com
           - |
