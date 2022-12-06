@@ -9,21 +9,14 @@ $schema: Dialog
                   #图片可以通过上方工具栏的图片功能上传
   
   内容:
-    - 云桌面上传:
-        云桌面id: dt-DxBhYg9z
-        文件名: OpenAI网络加速器
-        链接: https://res.pandateacher.com/X4LP1E141670317013015.zip
-    - 发言:
-        谁: 大乾
-        说:
-          - 上传完毕后点击桌面的文件夹 “OpenAI网络加速器”
-          - 再打开 “OpenAI网络加速器.exe”
-    
-    - 发言:
-        谁: 大乾
-        说:
-          - 打开 https://chat.openai.com
-          - |
-            账号: ezcea873@eylink.cn <br> 密码: cdxgi833268  
-          - 接下来就可以使用了
-           
+    - 练习场: 
+        类型: desktop
+        文稿路径: cloud-desktop
+        标题: 云桌面
+        描述: 点击进入全新的世界
+        参数: 
+          desktop:
+            云桌面id: dt-DxBhYg9z
+        对话占比: 30
+    - CourseFinished: 
+    - End: 
