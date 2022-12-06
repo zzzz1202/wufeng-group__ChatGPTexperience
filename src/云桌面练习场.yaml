@@ -41,8 +41,6 @@ $schema: Dialog
           - 双击后**不会出现任何反应**，不用担心，他已经在运行了。**不用重复双击哦**
           - 现在关闭这个文件夹，并打开**谷歌浏览器**。
 
-    - 图片:
-        地址: https://res.pandateacher.com/I5SU164R1670324578927.png
 
     - 发言:
         谁: 课小灵
@@ -53,6 +51,9 @@ $schema: Dialog
               ```
               https://chat.openai.com
               ```
+
+    - 图片:
+        地址: https://res.pandateacher.com/I5SU164R1670324578927.png
 
     - 发言:
         谁: 课小灵
@@ -95,5 +96,5 @@ $schema: Dialog
         谁: 课小灵
         说:          
 
-          - 你看，这就是我的对话，你来试试吧
+          - 你看，这就是我和AI的对话，你来试试吧。
            
